@@ -1,0 +1,19 @@
+{
+  "users": [
+    {
+      "id": "U5b0ddda0",
+      "name": "Admin",
+      "email": "admin@gmail.com",
+      "password": "Admin123",
+      "phone": "0765493954",
+      "role": "admin",
+      "vehicle": null,
+      "specialization": null,
+      "workshop": null,
+      "status": "active",
+      "available": 0,
+      "joined": "2026-03-19"
+    }
+  ],
+  "service_requests": []
+}
